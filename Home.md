@@ -131,10 +131,8 @@ Welcome to the WTC_studio.github.io wiki!
                             <img class="mySlides1" src="assets/images/feature-001.jpg" style="width:100%">
                             <img class="mySlides1" src="assets/images/feature-002.jpg" style="width:100%">
                             <img class="mySlides1" src="assets/images/feature-009.jpg" style="width:100%">
-
                        </div>
-            
-
+   
         <section id="product" > 
    <!--      <div class="container">  
              <div class="w3-container">  -->
@@ -156,8 +154,6 @@ Welcome to the WTC_studio.github.io wiki!
                 <img src="assets/images/開放空間位置-01.jpg" style="width:100%" onclick="onClick1(this)" class="w3-hover-opacity" alt="開放空間位置_B">
               </div>
 
-
-  
           </div>
         </div>     
        </section><!-- End of Service2 Section -->		
@@ -199,7 +195,7 @@ Welcome to the WTC_studio.github.io wiki!
       <img src="assets/images/company-311.jpg" style="width:100%" onclick=onclick=window.open("http://www.0933839877.com.tw") class="w3-hover-opacity" alt="康立衛生清潔"> 
     </div>
   </div>
-            <!-- 零件組合包代工製品展示 -->                                  
+            <!-- ****示 -->                                  
   <div class="w3-row-padding w3-center w3-section">
     <div class="w3-col s3 m3 l3">
       <img src="assets/images/company-011.jpg" style="width:100%" onclick=window.open("http://www.919413.com.tw") class="w3-hover-opacity" alt="睿承工商管理顧問社">
@@ -218,7 +214,7 @@ Welcome to the WTC_studio.github.io wiki!
 </div>
         </section>
 
-
+           <!-- 聯繫資訊 -->                      
         <section id="contact1" class="contact sections">
             <div class="container">
                     <div class="main_contact whitebackground">
